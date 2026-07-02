@@ -222,6 +222,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
 
-**Built with ❤️ by [Your Name](https://github.com/<hayatahmad1021>)**
+**Built   by [Hayat Ahmad](https://github.com/<hayatahmad1021>)**
 
 </div>
